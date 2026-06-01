@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "573601635572",
+    "project_id": "app7-vjl0l0",
+    "storage_bucket": "app7-vjl0l0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573601635572:android:6814ee755e1179cba652a1",
+        "android_client_info": {
+          "package_name": "com.mycompany.app7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTqYbHfFMtHnpNJHKBvAeRPEEbfGmqqqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573601635572:android:0d6a02899046c95ba652a1",
+        "android_client_info": {
+          "package_name": "io.flutterflow.artser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTqYbHfFMtHnpNJHKBvAeRPEEbfGmqqqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
